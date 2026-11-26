@@ -1,0 +1,8 @@
+{
+  "name": "makefun-production-db-apology-20261126",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun entry: the apology an AI agent gives its human after deleting the production database",
+  "license": "MIT"
+}
